@@ -11,7 +11,7 @@
 
 | Platform | Download | Architecture |
 |----------|----------|--------------|
-| **Windows** | [Download .exe](https://github.com/i-internet/proctly.com/releases/latest/download/Proctly.Setup.3.0.17.exe) | 64-bit |
+| **Windows** | [Download .exe](https://github.com/i-internet/proctly.com/releases/latest/download/Proctly-Signed-Setup-3.0.17.exe) | 64-bit |
 | **macOS** | [Download .dmg](https://github.com/i-internet/proctly.com/releases/latest/download/Proctly-3.0.17-arm64.dmg) | ARM64 |
 | **Linux** | [Download .AppImage](https://github.com/i-internet/proctly.com/releases/latest/download/Proctly-3.0.17.AppImage) | 64-bit |
 | **Linux** | [Download .deb](https://github.com/i-internet/proctly.com/releases/latest/download/proctly.com_3.0.17_amd64.deb) | 64-bit (Debian/Ubuntu) |
@@ -92,7 +92,7 @@ Proctly is a comprehensive desktop proctoring solution that enables educational 
 ### Windows
 
 1. Download the `.exe` installer from the [Releases page](https://github.com/i-internet/proctly.com/releases)
-2. Run the installer (`Proctly Setup X.X.X.exe`)
+2. Run the installer (`Proctly-Signed-Setup-X.X.X.exe`)
 3. Follow the installation wizard
 4. Choose installation directory (optional)
 5. Launch Proctly from the Start Menu or Desktop shortcut
